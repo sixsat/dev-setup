@@ -62,5 +62,7 @@ cp -f "$TARGET_DIR/lazygit/config.yml" "$LAZYGIT_CFG_DIR/config.yml"
 
 echo "✅ Setup Complete"
 echo "Run: source ~/.zshrc in ghostty"
-echo "⚠️ If got exit code 1, try run kiro-cli doctor and fix the issue until you get ✔ Everything looks good"
+echo "⚠️ If got exit code 1, try run kiro-cli doctor and fix the issue"
 echo "also open kiro-cli setting to set it up."
+
+# TODO: auto configure codex, claude-code, raycast, and mac settings

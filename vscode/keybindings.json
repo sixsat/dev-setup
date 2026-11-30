@@ -22,10 +22,19 @@
       "commands": [
         "workbench.action.createTerminalEditor",
         {
+          "command": "workbench.action.terminal.renameWithArg",
+          "args": { "name": "lazygit" }
+        },
+        {
           "command": "workbench.action.terminal.sendSequence",
           "args": { "text": "lazygit && exit\n" }
         }
       ]
     }
+  },
+  {
+    "key": "shift+cmd+`",
+    "command": "workbench.action.createTerminalEditor",
+    "when": "terminalProcessSupported"
   }
 ]
